@@ -1,0 +1,7 @@
+{
+  "name": "Project ASPER Mission Control",
+  "description": "Autonomous Space Planetary Exploration Rover dashboard featuring Gemini-powered digital twin simulation, visual feed generation, and telemetry tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
